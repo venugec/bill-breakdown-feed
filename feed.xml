@@ -17,6 +17,19 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/show-logo.jpg"/>
     <item>
+      <title>Bill Breakdown: The Veterans' Compensation COLA Act</title>
+      <description>Alex and Jordan explain the Veterans' Compensation Cost-of-Living Adjustment Act (P.L. 119-149): VA disability compensation and survivors' Dependency and Indemnity Compensation rise 3.6% on December 1, 2026, matching the Social Security COLA, automatically.
+
+Sources: Bill page (CRS summary): https://www.congress.gov/bill/119th-congress/house-bill/8552/all-info | Full law text (enrolled text, govinfo): https://www.govinfo.gov/content/pkg/BILLS-119hr8552enr/pdf/BILLS-119hr8552enr.pdf</description>
+      <pubDate>Sun, 29 Nov 2026 16:04:00 +0000</pubDate>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-971111da-7b55-47d1-992a-913b306f753d.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-971111da-7b55-47d1-992a-913b306f753d.mp3" length="3807486" type="audio/mpeg"/>
+      <itunes:duration>473</itunes:duration>
+      <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/veterans-cola.jpg"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Bill Breakdown: The Criminal History Access Act</title>
       <description>Alex and Jordan explain the Criminal History Access Act (P.L. 119-145): the state agencies that certify police officers can now get FBI criminal history records to vet candidates, closing a gap that let people with disqualifying records get certified.
 
