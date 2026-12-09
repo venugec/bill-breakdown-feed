@@ -17,6 +17,19 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/show-logo.jpg"/>
     <item>
+      <title>Bill Breakdown: The Safe Cloud Storage Act</title>
+      <description>Alex and Jordan explain the Safe Cloud Storage Act (P.L. 119-153): qualifying cloud vendors may store and process sensitive evidence for law enforcement and prosecutorial agencies, with liability protection for proper contract performance and strict security, access, encryption, audit, location, notice, and preservation rules.
+
+Sources: Congress.gov bill record and CRS summary: https://www.congress.gov/bill/119th-congress/house-bill/7834 | Enrolled bill text (govinfo): https://www.govinfo.gov/content/pkg/BILLS-119hr7834enr/html/BILLS-119hr7834enr.htm | Public Law 119-153 record (govinfo): https://www.govinfo.gov/app/details/PLAW-119publ153 | House Report 119-804 (govinfo): https://www.govinfo.gov/app/details/CRPT-119hrpt804</description>
+      <pubDate>Wed, 09 Dec 2026 16:01:37 +0000</pubDate>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-af697546-c41b-4115-8daf-13617a5274ce.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-af697546-c41b-4115-8daf-13617a5274ce.mp3" length="8464254" type="audio/mpeg"/>
+      <itunes:duration>527</itunes:duration>
+      <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/safe-cloud-storage.jpg"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Bill Breakdown: The Bipartisan American Affordability and Jobs Act</title>
       <description>Alex and Jordan explain the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, signed December 3, 2026): narrower, time-limited federal environmental review, limits on permit lawsuits and agency reversals, expanded federal transmission permitting, data centers carrying their own grid costs, faster energy permitting, and a tax exclusion for non-punitive sexual assault damages. The law does not itself approve any specific project.
 
