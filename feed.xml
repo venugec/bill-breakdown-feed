@@ -17,6 +17,19 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/show-logo.jpg"/>
     <item>
+      <title>Bill Breakdown: The ALS Reauthorization Act</title>
+      <description>Alex and Jordan explain the Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026 (P.L. 119-138): expanded-access research grants, neurodegenerative disease partnership and grants, and a new FDA action plan are extended through fiscal year 2031, with added safety reporting and renewal review. The law authorizes, but does not appropriate, $100 million per year.
+
+Sources: Congress.gov bill record and CRS summary: https://www.congress.gov/bill/119th-congress/house-bill/8205 | Enrolled bill text (govinfo): https://www.govinfo.gov/bulkdata/xml/BILLS/119/2/hr/BILLS-119hr8205enr.xml | Public Law 119-138 (govinfo): https://www.govinfo.gov/content/pkg/PLAW-119publ138/html/PLAW-119publ138.htm | House Report 119-733 (govinfo): https://www.govinfo.gov/content/pkg/CRPT-119hrpt733/html/CRPT-119hrpt733.htm</description>
+      <pubDate>Fri, 11 Dec 2026 16:06:05 +0000</pubDate>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-fa296c9c-4182-40fd-8fac-f460d95ab02b.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-fa296c9c-4182-40fd-8fac-f460d95ab02b.mp3" length="7173630" type="audio/mpeg"/>
+      <itunes:duration>447</itunes:duration>
+      <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/als-reauthorization.jpg"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Bill Breakdown: The Safe Cloud Storage Act</title>
       <description>Alex and Jordan explain the Safe Cloud Storage Act (P.L. 119-153): qualifying cloud vendors may store and process sensitive evidence for law enforcement and prosecutorial agencies, with liability protection for proper contract performance and strict security, access, encryption, audit, location, notice, and preservation rules.
 
