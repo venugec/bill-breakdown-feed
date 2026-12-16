@@ -17,6 +17,19 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/show-logo.jpg"/>
     <item>
+      <title>Bill Breakdown: The Financial Exploitation Prevention Act</title>
+      <description>Alex and Jordan explain the Financial Exploitation Prevention Act (P.L. 119-159): participating mutual fund companies may pause redemption payouts for up to 15 business days, plus 10 more under stricter conditions, when they reasonably believe an investor 65 or older, or an impaired adult, is being financially exploited. Participation is voluntary.
+
+Sources: Congress.gov: https://www.congress.gov/bill/119th-congress/house-bill/2478 | Enrolled bill text (govinfo): https://www.govinfo.gov/content/pkg/BILLS-119hr2478enr/pdf/BILLS-119hr2478enr.pdf | Enrolled bill details (govinfo): https://www.govinfo.gov/app/details/BILLS-119hr2478enr</description>
+      <pubDate>Wed, 16 Dec 2026 16:00:03 +0000</pubDate>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-c90c29bb-e46a-4631-b413-3602773cfafd.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-c90c29bb-e46a-4631-b413-3602773cfafd.mp3" length="8009060" type="audio/mpeg"/>
+      <itunes:duration>499</itunes:duration>
+      <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/financial-exploitation-prevention.jpg"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Bill Breakdown: The End Tax Penalties on American Hostages Act</title>
       <description>Alex and Jordan explain the End Tax Penalties on American Hostages Act (P.L. 119-161): covered federal tax deadlines, interest, and penalties pause during unlawful detention or hostage taking abroad, spouses are covered, Treasury must suspend accrual and collection in its systems, and a refund program reaches penalties tied to detention periods back to 2021. The underlying tax is not forgiven.
 
