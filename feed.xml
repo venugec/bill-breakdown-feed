@@ -17,6 +17,19 @@
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/show-logo.jpg"/>
     <item>
+      <title>Bill Breakdown: The Counterfeit Notification Act</title>
+      <description>Alex and Jordan explain the Counterfeit Notification Act (P.L. 119-148): Customs and Border Protection can share more information about suspected counterfeit imports, including packing materials, containers, and nonpublic marketplace and logistics data it already holds, with trademark and copyright owners and other interested parties.
+
+Sources: Congress.gov: https://www.congress.gov/bill/119th-congress/house-bill/4930 | Public law text (govinfo): https://www.govinfo.gov/content/pkg/PLAW-119publ148/pdf/PLAW-119publ148.pdf | Public law details (govinfo): https://www.govinfo.gov/app/details/PLAW-119publ148</description>
+      <pubDate>Fri, 25 Dec 2026 16:01:48 +0000</pubDate>
+      <guid isPermaLink="true">https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-56f91623-0068-4a20-9ea2-b35f708ecf5f.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1220496047823149/a616bd34-6bf1-4a5f-badc-0a0a848862b9/ep-56f91623-0068-4a20-9ea2-b35f708ecf5f.mp3" length="8837348" type="audio/mpeg"/>
+      <itunes:duration>551</itunes:duration>
+      <itunes:image href="https://venugec.github.io/bill-breakdown-feed/covers/counterfeit-notification-act.jpg"/>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Bill Breakdown: The Recovery of Stolen Checks Act</title>
       <description>Alex and Jordan explain the Recovery of Stolen Checks Act (P.L. 119-157): Treasury must write rules within 6 months, by June 9, 2027, letting an eligible taxpayer elect direct deposit for a replacement tax refund when the original paper refund check was lost or stolen, instead of another paper check.
 
